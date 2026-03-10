@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+.caja1{
+    background-color: rgb(201, 233, 233);
+    color: rgb(197, 28, 62);
+    height: 100px;
+    width: 200px;
+    text-align: center;
+    border: 3px solid lightpink;
+    margin: 20px;
+    padding: 10px;
+}
+
+.caja2{
+    background-color: rgb(231, 185, 243);
+    color: rgb(68, 88, 28);
+    height: 100px;
+    width: 200px;
+    text-align: center;
+    border: 3px dotted cornflowerblue;
+    margin: 50px;
+    padding: 10px;
+}
